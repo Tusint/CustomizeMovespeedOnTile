@@ -1,0 +1,3 @@
+title: "Customize Movespeed on Tile"
+description: "通过 config.json 自定义复制人在不同砖块上的移动速度倍率。\nAuthor: Tusint"
+staticID: "CustomizeMovespeedOnTile"
