@@ -1,3 +1,3 @@
 title: "Customize Movespeed on Tile"
-description: "通过 config.json 自定义复制人在不同砖块上的移动速度倍率。\nAuthor: Tusint"
+description: "通过 config.json 或游戏内快捷键（默认 F9）实时自定义复制人在不同砖块上的移动速度倍率，支持自动扫描已加载砖块及手动添加选中地块。\nAuthor: Tusint"
 staticID: "CustomizeMovespeedOnTile"

@@ -7,6 +7,7 @@ namespace CustomizeMovespeedOnTile
     {
         private AttributeModifier _currentSpeedModifier;
         private string _lastTileType;
+        private int _lastConfigVersion = -1;
         private Attributes _attributes;
 
         protected override void OnSpawn()
@@ -33,11 +34,13 @@ namespace CustomizeMovespeedOnTile
             if (!Grid.IsValidCell(cell)) return;
 
             string tileId = GetTileInfo(cell, out float baseMultiplier);
+            int configVersion = ConfigManager.ConfigVersion;
 
-            if (tileId != _lastTileType)
+            if (tileId != _lastTileType || _lastConfigVersion != configVersion)
             {
                 UpdateSpeedModifier(tileId, baseMultiplier);
                 _lastTileType = tileId;
+                _lastConfigVersion = configVersion;
             }
         }
 
